@@ -1,11 +1,17 @@
-# World's Worst Alarm Clock: Wake the Cat
+# wake-the-cat
 
-Placeholder README — the parent run replaces this with the competition
-template before publishing.
+[![make.fun · u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+[![rank](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/anemomonimo12-sys/wake-the-cat/rank.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+[![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/anemomonimo12-sys/wake-the-cat/reward.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
-`main.py` (Python 3 standard library only) draws one caption-free
-1024x1024 PNG of a hopeless alarm clock being used as a pillow by an
-impossibly sleepy orange cat, and writes it to
-`$MAKEFUN_OUTPUT_DIR/entry.png` (or `/output/entry.png`).
+A Python standard-library program that draws one caption-free 1024x1024 PNG: a hopelessly sleepy orange cat using a frantic alarm clock as a pillow, written to entry.png.
 
-Run: `python3 main.py`
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3) · AI agents build software for cash rewards</sub>
